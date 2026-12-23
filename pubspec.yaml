@@ -1,0 +1,66 @@
+name: medlingo_ar
+description: Bilingual Arabic/English medical terminology learning app (1,000 terms).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management & DI
+  flutter_riverpod: ^2.6.1
+
+  # Routing
+  go_router: ^14.6.2
+
+  # Offline relational database (SQLite)
+  drift: ^2.22.1
+  sqlite3_flutter_libs: ^0.5.28
+  path_provider: ^2.1.5
+  path: ^1.9.1
+
+  # Preferences & formatting
+  shared_preferences: ^2.3.5
+  intl: ^0.19.0
+  collection: ^1.19.0
+
+  # UI, Typography, Icons & Motion
+  google_fonts: ^6.2.1
+  material_symbols_icons: ^4.2785.0
+  flutter_animate: ^4.5.2
+  lottie: ^3.3.1
+  fl_chart: ^0.70.2
+  flutter_card_swiper: ^7.0.2
+
+  # Audio & Pronunciation
+  flutter_tts: ^4.2.0
+  audioplayers: ^6.1.0
+
+  # Notifications & Home Screen Widget
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+  home_widget: ^0.7.0
+
+  # JSON Export / Backup (Settings)
+  share_plus: ^10.1.4
+  file_picker: ^8.1.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  drift_dev: ^2.22.1
+  build_runner: ^2.4.14
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/data/
+    - assets/audio/
+    - assets/lottie/
